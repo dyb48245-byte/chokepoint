@@ -1,0 +1,41 @@
+{
+  "name": "chokepoint-relate",
+  "version": "1.0.0",
+  "description": "Find the single permission cut that breaks every AI agent Lethal Trifecta kill-chain — powered by Relate by Neo4j (Cypher 25, Vector Search, .rl single-file graph, MCP & WASM).",
+  "type": "module",
+  "license": "MIT",
+  "bin": {
+    "chokepoint": "./bin/chokepoint.mjs"
+  },
+  "scripts": {
+    "dev": "vite --config web/vite.config.js",
+    "build": "vite build --config web/vite.config.js",
+    "preview": "vite preview --config web/vite.config.js",
+    "test": "node --test test/chokepoint.test.mjs",
+    "build:examples": "node scripts/build-examples.mjs",
+    "cli": "node bin/chokepoint.mjs",
+    "mcp": "node src/mcp/server.mjs"
+  },
+  "keywords": [
+    "relate",
+    "neo4j",
+    "cypher",
+    "graph-database",
+    "mcp",
+    "ai-agents",
+    "security",
+    "lethal-trifecta",
+    "wasm"
+  ],
+  "dependencies": {
+    "@relate/relate": "^1.5.0",
+    "@relate/relate-wasm": "^1.5.0",
+    "lucide-react": "^0.511.0",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "vite": "^6.3.5"
+  }
+}
